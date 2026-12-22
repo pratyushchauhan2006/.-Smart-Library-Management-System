@@ -1,0 +1,24 @@
+# Maven build output
+target/
+
+# SQLite database (auto-generated at runtime)
+*.db
+*.db-journal
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
